@@ -1,32 +1,15 @@
-# Python
+# Ignore large data and vector stores
+data/vector_store/
+vector_store/
+
+# Python cache
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-.python-version
 .venv/
 env/
 venv/
-
-# Data and vector stores
-data/vector_store/
-vector_store/
-*.bin
-*.sqlite3
-*.pkl
-*.pickle
-
-# Logs and cache
-*.log
-*.tmp
-.DS_Store
-.ipynb_checkpoints/
-
-# Environment & secret files
-.env
-
-# VSCode
-.vscode/
-
 # Jupyter
 .ipynb_checkpoints/
+
+# Secrets
+.env
