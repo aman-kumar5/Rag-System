@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.pytest_cache/
+__pycache__/
+*.pyc
+# ML artifacts
+*.pkl
+*.joblib
+*.model
+
+# Environment
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite3
+
+# ChromaDB
+chroma_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+frontend/dist/
+
+# Data (keep samples, ignore large files)
+data/raw/
+*.arrow
+huggingface/
+
+# Logs
+*.log
+
+# Temporary
+scratch/
